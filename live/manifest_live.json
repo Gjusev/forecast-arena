@@ -4,17 +4,17 @@
   "n_series": 1,
   "horizon": 24,
   "origins": [
-    51864
+    51912
   ],
   "models": [
     "timesfm_3_0"
   ],
   "python": "3.12.16",
   "platform": "Linux-7.0.0-1020-azure-x86_64-with-glibc2.43",
-  "started": "2026-12-01T12:17:10",
-  "finished": "2026-12-01T12:17:10",
+  "started": "2026-12-02T18:34:42",
+  "finished": "2026-12-02T18:34:42",
   "wall_seconds": null,
   "per_model_seconds": {
-    "timesfm_3_0": 23.529843427999992
+    "timesfm_3_0": 7.0911500760000195
   }
 }
