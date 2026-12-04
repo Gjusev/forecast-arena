@@ -11,10 +11,10 @@
   ],
   "python": "3.12.16",
   "platform": "Linux-7.0.0-1020-azure-x86_64-with-glibc2.43",
-  "started": "2026-12-03T22:24:06",
-  "finished": "2026-12-03T22:24:06",
+  "started": "2026-12-04T11:44:38",
+  "finished": "2026-12-04T11:44:38",
   "wall_seconds": null,
   "per_model_seconds": {
-    "timesfm_3_0": 7.639203241000075
+    "timesfm_3_0": 0.0
   }
 }
