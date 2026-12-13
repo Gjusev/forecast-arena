@@ -10,11 +10,11 @@
     "timesfm_3_0"
   ],
   "python": "3.12.16",
-  "platform": "Linux-7.0.0-1018-aws-x86_64-with-glibc2.43",
-  "started": "2026-12-12T12:35:31",
-  "finished": "2026-12-12T12:35:31",
+  "platform": "Linux-7.0.0-1020-azure-x86_64-with-glibc2.43",
+  "started": "2026-12-13T10:21:41",
+  "finished": "2026-12-13T10:21:41",
   "wall_seconds": null,
   "per_model_seconds": {
-    "timesfm_3_0": 9.294289829000036
+    "timesfm_3_0": 0.0
   }
 }
