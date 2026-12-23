@@ -26,6 +26,8 @@ jobs:
           python-version: "3.12"
       - name: Install all model extras
         run: uv sync --group dev --extra ml --extra foundation
+      - name: Install Timestral (GitHub only, not on PyPI)
+        run: uv pip install "timestral @ git+https://github.com/mistralai/timestral.git@a534bdbd244d64f3d9d743f46c7bf6fc330ed4ff"
       - name: Forecast tomorrow, score yesterday
         run: uv run --no-sync python scripts/live_forecast.py
       - name: Commit the forecast (this is the publication)
@@ -45,3 +47,11 @@ jobs:
         env:
           HF_TOKEN: ${{ secrets.HF_TOKEN }}
         run: uv run --no-sync python scripts/collect_pegelonline.py --hf-repo Gjusev/pegelonline
+      # Runs last: the forecasts of the healthy models are already published.
+      # Without this step the job stayed green while two models never ran.
+      - name: Fail if a model did not run
+        run: |
+          uv run --no-sync python -c "
+          import json, sys
+          failed = json.load(open('live/pending.json'))['models_failed']
+          sys.exit(f'models that did not run: {failed}' if failed else 0)"
