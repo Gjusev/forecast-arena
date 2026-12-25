@@ -893,6 +893,32 @@
    }
   },
   {
+   "origin_ts": "2026-12-19 00:00:00+01:00",
+   "models": {
+    "chronos_2": {
+     "mae": 11.564,
+     "coverage_80": 0.75
+    },
+    "hour_of_week_climatology": {
+     "mae": 160.411
+    },
+    "lightgbm": {
+     "mae": 24.373
+    },
+    "seasonal_naive_24h": {
+     "mae": 30.152,
+     "coverage_80": 0.958
+    },
+    "timesfm_3_0": {
+     "mae": 12.309,
+     "coverage_80": 0.708
+    },
+    "xgboost": {
+     "mae": 22.742
+    }
+   }
+  },
+  {
    "origin_ts": "2026-12-21 00:00:00+01:00",
    "models": {
     "chronos_2": {
@@ -995,48 +1021,82 @@
      "mae": 29.138
     }
    }
+  },
+  {
+   "origin_ts": "2026-12-25 00:00:00+01:00",
+   "models": {
+    "chronos_2": {
+     "mae": 12.707,
+     "coverage_80": 0.958
+    },
+    "hour_of_week_climatology": {
+     "mae": 41.384
+    },
+    "lightgbm": {
+     "mae": 19.089
+    },
+    "seasonal_naive_24h": {
+     "mae": 53.102,
+     "coverage_80": 0.375
+    },
+    "timesfm_3_0": {
+     "mae": 21.205,
+     "coverage_80": 0.625
+    },
+    "timestral_209M": {
+     "mae": 12.232,
+     "coverage_80": 1.0
+    },
+    "timestral_28M": {
+     "mae": 9.084,
+     "coverage_80": 1.0
+    },
+    "xgboost": {
+     "mae": 20.292
+    }
+   }
   }
  ],
  "leaderboard": [
   {
    "model": "timestral_209M",
-   "mean_mae": 8.533,
-   "n": 1
+   "mean_mae": 10.383,
+   "n": 2
   },
   {
    "model": "timestral_28M",
-   "mean_mae": 12.683,
-   "n": 1
+   "mean_mae": 10.883,
+   "n": 2
   },
   {
    "model": "chronos_2",
-   "mean_mae": 34.08,
-   "n": 38
+   "mean_mae": 32.983,
+   "n": 40
   },
   {
    "model": "lightgbm",
-   "mean_mae": 35.427,
-   "n": 38
+   "mean_mae": 34.743,
+   "n": 40
   },
   {
    "model": "timesfm_3_0",
-   "mean_mae": 38.951,
-   "n": 38
+   "mean_mae": 37.841,
+   "n": 40
   },
   {
    "model": "xgboost",
-   "mean_mae": 39.849,
-   "n": 38
+   "mean_mae": 38.933,
+   "n": 40
   },
   {
    "model": "seasonal_naive_24h",
-   "mean_mae": 55.278,
-   "n": 38
+   "mean_mae": 54.595,
+   "n": 40
   },
   {
    "model": "hour_of_week_climatology",
-   "mean_mae": 85.181,
-   "n": 38
+   "mean_mae": 85.967,
+   "n": 40
   }
  ]
 }
