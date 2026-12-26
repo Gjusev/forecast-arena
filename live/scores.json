@@ -1055,48 +1055,82 @@
      "mae": 20.292
     }
    }
+  },
+  {
+   "origin_ts": "2026-12-26 00:00:00+01:00",
+   "models": {
+    "chronos_2": {
+     "mae": 51.94,
+     "coverage_80": 0.0
+    },
+    "hour_of_week_climatology": {
+     "mae": 75.813
+    },
+    "lightgbm": {
+     "mae": 39.505
+    },
+    "seasonal_naive_24h": {
+     "mae": 53.683,
+     "coverage_80": 0.833
+    },
+    "timesfm_3_0": {
+     "mae": 51.22,
+     "coverage_80": 0.25
+    },
+    "timestral_209M": {
+     "mae": 57.48,
+     "coverage_80": 0.125
+    },
+    "timestral_28M": {
+     "mae": 59.819,
+     "coverage_80": 0.0
+    },
+    "xgboost": {
+     "mae": 35.886
+    }
+   }
   }
  ],
  "leaderboard": [
   {
    "model": "timestral_209M",
-   "mean_mae": 10.383,
-   "n": 2
+   "mean_mae": 26.082,
+   "n": 3
   },
   {
    "model": "timestral_28M",
-   "mean_mae": 10.883,
-   "n": 2
+   "mean_mae": 27.195,
+   "n": 3
   },
   {
    "model": "chronos_2",
-   "mean_mae": 32.983,
-   "n": 40
+   "mean_mae": 33.445,
+   "n": 41
   },
   {
    "model": "lightgbm",
-   "mean_mae": 34.743,
-   "n": 40
+   "mean_mae": 34.859,
+   "n": 41
   },
   {
    "model": "timesfm_3_0",
-   "mean_mae": 37.841,
-   "n": 40
+   "mean_mae": 38.168,
+   "n": 41
   },
   {
    "model": "xgboost",
-   "mean_mae": 38.933,
-   "n": 40
+   "mean_mae": 38.858,
+   "n": 41
   },
   {
    "model": "seasonal_naive_24h",
-   "mean_mae": 54.595,
-   "n": 40
+   "mean_mae": 54.573,
+   "n": 41
   },
   {
    "model": "hour_of_week_climatology",
-   "mean_mae": 85.967,
-   "n": 40
+   "mean_mae": 85.719,
+   "n": 41
   }
  ]
 }
